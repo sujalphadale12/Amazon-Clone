@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<script>
+
+    //print each name
+
+    const names = ["Amit", "Rahul", "Sneha", "Pooja"];
+    names.forEach((element)=>{
+       console.log(element);
+    });
+    
+    
+    //Double Each Number
+    const numbers = [1, 2, 3, 4, 5];
+    numbers.forEach((element)=>{
+        console.log(element*2);
+    });
+
+    //Q3. Print Index with Value
+
+    const fruits = ["Apple", "Banana", "Mango"];
+    fruits.forEach((val,index)=>{
+        console.log(index+" "+val);
+    });
+
+    //Q4. Total of All Marks
+    const marks = [75, 80, 65, 90];
+     let total = 0;
+
+     marks.forEach((elements)=>
+    {
+        total=total+elements;
+        
+    });
+    console.log(total);
+    
+// Capitalize Each Word
+const words = ["hello", "world", "javascript"];
+words.forEach((element)=>
+{
+   console.log(element.toUpperCase());
+});
+
+//EXTRACT NAME from the object
+
+const students = [
+  { name: "Amit", age: 20 },
+  { name: "Pooja", age: 21 },
+];
+
+students.forEach((element)=>
+{
+  console.log(element["name"]);
+});
+
+// Filter Even Numbers (Using forEach)  
+
+const numbers1 = [1, 2, 3, 4, 5, 6];
+numbers1.forEach((element)=>
+{
+    if(element%2==0)
+{
+    console.log(element);
+}
+});
+
+// Q9. Mark Passed Students
+const results = [
+  { name: "Amit", marks: 45 },
+  { name: "Pooja", marks: 30 },
+  { name: "Sneha", marks: 50 }
+];
+
+result=[]
+results.forEach((mark)=>{
+
+    if(mark["marks"]>35)
+ {
+    console.log("pass");
+ }
+ else{
+
+    console.log("fail");
+ }
+});
+
+//Count Occurrences of Each Letter
+const word = "hello";
+const count = {};
+
+word.split("").forEach((letter)=>
+{
+ if(count[letter])
+ {
+    count[letter]++;
+ }
+ else{
+    count[letter]=1;
+ }
+});
+console.log(count);
+
+
+</script>
+<body>
+    
+</body>
+</html>
